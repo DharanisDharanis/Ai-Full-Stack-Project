@@ -1,0 +1,83 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+/* App navbar */
+.app-navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1100;
+  background: #ffffff;
+  border-bottom: 1px solid rgba(15,23,42,0.06);
+}
+.app-navbar .nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.75rem 1rem;
+}
+.app-navbar .brand {
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+.app-navbar .nav-actions a + a { margin-left: 0.5rem }
+
+/* Hero */
+.hero { padding: 4rem 1rem; }
+.hero-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+.hero-media { text-align: center; }
+.hero-image { width: 100%; max-width: 1000px; height: auto; border-radius: 12px; box-shadow: 0 8px 30px rgba(2,6,23,0.25); }
+.hero-content { text-align: center; }
+.hero-content h1 { font-size: 2.25rem; margin-bottom: 0.5rem; }
+.hero-content .lead { color: #475569; margin-bottom: 1rem; }
+.hero-cta .btn + .btn { margin-left: 0.6rem }
+
+@media(min-width:900px) {
+  .hero-inner { grid-template-columns: 1fr 420px; }
+  .hero-content { text-align: left; padding-left: 1.5rem }
+}
+
+/* Auth pages */
+.auth-page { min-height: 70vh; display: flex; align-items: center; justify-content: center; padding: 2rem; }
+
